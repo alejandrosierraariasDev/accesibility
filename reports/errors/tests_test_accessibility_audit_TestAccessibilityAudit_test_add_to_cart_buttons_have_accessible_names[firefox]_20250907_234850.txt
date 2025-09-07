@@ -1,0 +1,21 @@
+Error en el test: tests/test_accessibility_audit.py::TestAccessibilityAudit::test_add_to_cart_buttons_have_accessible_names[firefox]
+----------------------------------------
+Timestamp: 2025-09-07 23:48:50
+----------------------------------------
+
+self = <test_accessibility_audit.TestAccessibilityAudit object at 0x7deb54542b10>, logged_in_page = <Page url='https://www.saucedemo.com/inventory.html'>
+
+    @pytest.mark.wcag
+    @pytest.mark.buttons
+    def test_add_to_cart_buttons_have_accessible_names(self, logged_in_page: Page):
+        add_to_cart_buttons = logged_in_page.locator('button.btn_inventory')
+        count = add_to_cart_buttons.count()
+    
+        for i in range(count):
+            button = add_to_cart_buttons.nth(i)
+            button_text = button.text_content().strip()
+>           button_snapshot = button.accessibility.snapshot()
+                              ^^^^^^^^^^^^^^^^^^^^
+E           AttributeError: 'Locator' object has no attribute 'accessibility'
+
+tests/test_accessibility_audit.py:81: AttributeError

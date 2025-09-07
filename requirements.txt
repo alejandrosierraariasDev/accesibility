@@ -1,0 +1,6 @@
+pytest
+playwright
+pytest-playwright
+axe-playwright-python
+pytest-html
+pip

@@ -1,0 +1,88 @@
+# Entornos virtuales
+.venv/
+venv/
+ENV/
+
+# Archivos de entorno
+.env
+.env.local
+.env.*.local
+
+# Archivos de PyCharm/.idea
+.idea/
+*.iml
+*.iws
+*.ipr
+.idea_modules/
+
+# Archivos de caché de Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Archivos de instalación de paquetes
+pip-log.txt
+pip-delete-this-directory.txt
+
+# Archivos de entorno virtual
+.env
+.venv
+env/
+venv/
+ENV/
+
+# Archivos de Jupyter Notebook
+.ipynb_checkpoints
+
+# Archivos de test
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+.pytest-xdist
+.pytest_playwright/
+
+# Archivos de sistema
+.DS_Store
+Thumbs.db
+
+# Archivos de configuración local
+local_settings.py
+db.sqlite3
+db.sqlite3-journal
+
+# Archivos generados por Playwright
+playwright/.cache/
+playwright/.local-browsers/
+playwright/.playwright/
+playwright-report/
+test-results/
+
+# Archivos de reportes de pruebas
+report.html
+*.html
