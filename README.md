@@ -1,4 +1,4 @@
-# 🎯 Pruebas de Accesibilidad Web con Playwright
+# 🎯 Web Accessibility Testing with Playwright
 
 <div align="center">
   
@@ -7,85 +7,84 @@
 ![Pytest](https://img.shields.io/badge/Pytest-0D9E48?style=for-the-badge&logo=pytest&logoColor=white)
 </div>
 
-## 📋 Descripción
-Esta es una suite de pruebas automatizadas para auditar la accesibilidad web del sitio de demostración Saucedemo. El proyecto utiliza la API nativa de Playwright y Pytest para verificar el cumplimiento de los estándares de las WCAG.
-## 🚀 Características
+## 📋 Overview
+An automated test suite that audits the web accessibility of the Saucedemo demo site. It uses the native Playwright API and Pytest to check compliance with WCAG standards.
 
-- ✅ Auditoría de WCAG 2.1: Verificación de principios clave de accesibilidad, como la navegación por teclado y la estructura semántica.
-- ⌨️ Validación de navegación: Pruebas de navegación por teclado para elementos interactivos.
-- 📸 Capturas de pantalla automáticas: Captura de la UI en el momento exacto del fallo para una depuración visual.
-- 🛠️ Centralización de código: Configuración de pruebas compartida con conftest.py y una clase de auditoría unificada.
-- 📊 Informes detallados: Generación de informes HTML y de texto.
-## 🗂 Estructura del Proyecto
+## 🚀 Features
+
+- ✅ WCAG 2.1 audit: checks key accessibility principles such as keyboard navigation and semantic structure.
+- ⌨️ Navigation checks: keyboard navigation tests for interactive elements.
+- 📸 Automatic screenshots: captures the UI at the exact moment of failure for visual debugging.
+- 🛠️ Shared code: common test setup in conftest.py and a single audit class.
+- 📊 Detailed reports: HTML and text reports.
+
+## 🗂 Project structure
 
 ```
 accesibility/
-├── tests/                      # Directorio de pruebas
-│   ├── conftest.py            # Configuración compartida de Pytest
-│   └── test_accessibility_audit.py  # Pruebas de accesibilidad
-├── reports/                   # Reportes generados
-│   ├── assets/                # Recivos para los reportes HTML
-│   ├── errors/                # Capturas de pantalla de errores
-│   └── reporte_completo.html  # Reporte HTML de las pruebas
-├── .gitignore                 # Archivos ignorados por Git
-├── pytest.ini                 # Configuración de Pytest
-├── README.md                  # Este archivo
-└── requirements.txt           # Dependencias del proyecto
+├── tests/                      # Tests
+│   ├── conftest.py            # Shared Pytest setup
+│   └── test_accessibility_audit.py  # Accessibility tests
+├── reports/                   # Generated reports
+│   ├── assets/                # Assets for the HTML reports
+│   ├── errors/                # Failure screenshots
+│   └── reporte_completo.html  # HTML test report
+├── .gitignore                 # Files ignored by Git
+├── pytest.ini                 # Pytest configuration
+├── README.md                  # This file
+└── requirements.txt           # Project dependencies
 ```
 
-## 🛠️ Tecnologías Utilizadas
+## 🛠️ Tech stack
 
-- **Python 3.8+** - Lenguaje principal
-- **Playwright** - Automatización de navegador multi-plataforma
-- **Pytest** - Framework de pruebas
-- **Pytest-html** - Generación de informes detallados
-- **Pytest-xdist** - Ejecución paralela de pruebas
-- **Pytest-rerunfailures** - Reintento de pruebas fallidas
+- **Python 3.8+**: main language
+- **Playwright**: cross-platform browser automation
+- **Pytest**: test framework
+- **Pytest-html**: detailed reports
+- **Pytest-xdist**: parallel test runs
+- **Pytest-rerunfailures**: retries for failed tests
 
-## ⚙️ Configuración
+## ⚙️ Setup
 
-1. **Clonar el repositorio**
+1. **Clone the repository**
    ```bash
    git clone https://github.com/alejandrosierraariasDev/accesibility.git
    cd accesibility
    ```
 
-2. **Crear y activar entorno virtual**
+2. **Create and activate a virtual environment**
    ```bash
    python -m venv .venv
-   source .venv/bin/activate  # En Windows: .venv\Scripts\activate
+   source .venv/bin/activate  # On Windows: .venv\Scripts\activate
    ```
 
-3. **Instalar dependencias**
+3. **Install dependencies**
    ```bash
    pip install -r requirements.txt
    ```
 
-4. **Instalar navegadores para Playwright**
+4. **Install the Playwright browsers**
    ```bash
    playwright install
    ```
 
-## 🧪 Ejecutar Pruebas
+## 🧪 Running the tests
 
-Para ejecutar todas las pruebas:
+Run every test:
 ```bash
 pytest tests/ -v --html=reports/test_report.html
 ```
 
-Para ejecutar una prueba específica:
+Run a single test:
 ```bash
-pytest tests/test_accesibilidad.py::test_nombre_del_test -v
+pytest tests/test_accessibility_audit.py::<test_name> -v
 ```
 
+## 📝 Reports
 
+Accessibility reports are generated in the `reports/` folder after every run. Each report includes:
 
-## 📝 Reportes
-
-Los informes de accesibilidad se generan automáticamente en el directorio `reports/` después de cada ejecución. Cada informe incluye:
-
-- Lista de violaciones de accesibilidad
-- Nivel de impacto de cada problema
-- Enlaces a documentación para solucionar los problemas
-- Captura de los elementos problemáticos
-
+- The list of accessibility violations
+- The impact level of each issue
+- Links to documentation on how to fix them
+- Screenshots of the offending elements
